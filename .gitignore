@@ -1,0 +1,31 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build folders
+Debug/
+Release/
+x64/
+x86/
+bin/
+obj/
+
+# Intermediate files
+*.ipch
+*.pdb
+*.ilk
+*.tlog
+*.idb
+*.iobj
+
+# Executables
+*.exe
+*.dll
+
+# Logs
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
